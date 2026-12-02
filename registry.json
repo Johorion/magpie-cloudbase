@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "package": "@johorion/magpie-cloudbase",
+      "name": "cloudbase",
+      "providers": [
+        "cloudbase"
+      ],
+      "icon": "icon.svg",
+      "summary": {
+        "en": "CloudBase gateway: an OpenAI-compatible endpoint you host yourself on WeChat CloudBase, with local prompt sanitizing",
+        "zh": "自建的云开发网关接入 magpie，出网前清洗身份词"
+      }
+    }
+  ]
+}
